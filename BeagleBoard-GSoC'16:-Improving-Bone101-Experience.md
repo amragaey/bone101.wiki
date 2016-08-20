@@ -72,16 +72,16 @@ Figure: Screenshot of Final BBUI Progress
 
 ***
 
-### Phase 2 : Python Integration to bone101
+## Phase 2 : Python Integration to bone101
 Kindly refer to the wiki page of my forked Bonescript repository on this link:
 https://github.com/amragaey/bonescript/wiki/GSoC'16-Bone101:-Python-Integration-Phase
 
 ***
 
-### Phase 3 : Cloud9 IDE
+## Phase 3 : Cloud9 IDE
 This phase was investigated in the beginning and found out that it’s not possible to view and run bone101 examples in Cloud9 IDE. The only thing that is available in Cloud9 API is to create a button that could open specific URL in the IDE, that could be the bone101 example page, but there will be no direct communication between the page examples and cloud9 runner. Therefore, there’s no implementation done in this phase.
 
 ***
 
-### Conclusion
+## Conclusion
 I would like to thank my mentors, specially Jason Kridner who gave me this wonderful opportunity. This project not only exposed me to write code but also taught me a lot about the processes involved in real world software development, I will be available to continue what I missed after GSoC, I also hope to continue being associated with BeagleBoard.org and keep contributing to open source software development.
