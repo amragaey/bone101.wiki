@@ -1,9 +1,14 @@
 **Hi, my name is Amr Ragaey!**
 
 This project is a part of Google Summer of Code 2016 under the organization BeagleBoard and is aimed to improve the experience of Bone101 to make the most use of it to be friendly to novice developers. The project is mainly divided into two phases, the first is the re-implementation of BBUI (Beaglebone User Interface), and the second is to run Python scripts in bone101 pages. There are two other low-priority phases; the initial one which includes some fixes and debugging, and the last one was to propose an idea of launching Bone101 examples in Cloud9 IDE.
-At the outset, I would like to thank my mentors, specially Jason Kridner who gave me this wonderful opportunity. This project not only exposed me to write code but also taught me a lot about the processes involved in real world software development. I hope to continue being associated with BeagleBoard.org and keep contributing to open source software development.
 
 **Mentors** : Jason Kridner, and Alexander Hiam.
+
+* elinux: http://goo.gl/zsgjT4
+* mailing list: https://goo.gl/HftHUL
+* IRC channel: #beagle-gsoc
+* IRC nickname: amragaey
+* email: amragaey@gmail.com
 
 ***
 
@@ -79,3 +84,4 @@ This phase was investigated in the beginning and found out that it’s not possi
 ***
 
 ### Conclusion
+I would like to thank my mentors, specially Jason Kridner who gave me this wonderful opportunity. This project not only exposed me to write code but also taught me a lot about the processes involved in real world software development, I will be available to continue what I missed after GSoC, I also hope to continue being associated with BeagleBoard.org and keep contributing to open source software development.
