@@ -68,7 +68,8 @@ Figure: Screenshot of Final BBUI Progress
 ***
 
 ### Phase 2 : Python Integration to bone101
-Kindly refer to the wiki page on Bonescript GitHub repository - (working)
+Kindly refer to the wiki page of my forked Bonescript repository on this link:
+https://github.com/amragaey/bonescript/wiki/GSoC'16-Bone101:-Python-Integration-Phase
 
 ***
 
