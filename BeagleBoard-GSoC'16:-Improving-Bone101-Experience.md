@@ -55,7 +55,7 @@ Figure: Screenshot of Final BBUI Progress
 * Adding Hardware part, that includes communication between Beaglebone and BBUI through socket calls. [reference code](https://github.com/jadonk/bone101/blob/gh-pages/Support/bone101/UI/bbui.js#L64-L90)
 * Enhancing state diagram.
 
-### Demo
+### Demo (Video)
 
 [![BBUI Demo Video](http://i1064.photobucket.com/albums/u367/Amr_Ragaey/bbui-video_zps6lamly7k.png)](https://youtu.be/8IWdSA3ClZE)
 ### Links
