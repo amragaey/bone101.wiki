@@ -67,9 +67,10 @@ Figure: Screenshot of Final BBUI Progress
 [![BBUI Demo Video](http://i1064.photobucket.com/albums/u367/Amr_Ragaey/bbui-video_zps6lamly7k.png)](https://youtu.be/8IWdSA3ClZE)
 ### Links
 
-* BBUI: http://amragaey.github.io/bone101/Support/bone101/UI/ 
+* BBUI: http://amragaey.github.io/bone101/Support/bone101/UI/
+* BBUI Document: https://github.com/amragaey/bone101/blob/gh-pages/Support/bone101/UI/README.md
 * State-Diagram: http://jadonk.github.io/bone101/Support/bone101/UI/fsm/
-* GitHub Repo: https://github.com/amragaey/bone101/tree/gh-pages/Support/bone101 
+* GitHub Repo: https://github.com/amragaey/bone101/
 * Commits list of Phase 0&1: https://github.com/amragaey/bone101/commits?author=amragaey
 
 ***
